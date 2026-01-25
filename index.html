@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task List with Status Counters</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="box">
+        <h1>Task List with Status Counters</h1>
+
+        <label for="taskinput">Add task</label><br>
+        <input type="text" id="taskinput"><br>
+
+        <input type="checkbox" id="statuscheck">
+        <label for="statuscheck">Completed</label><br><br>
+
+        <button id="btn">Add</button><br>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Task</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="tasklst"></tbody>
+        </table>
+
+        <p>
+            Total - <span id="total">0</span><br>
+            Completed - <span id="completed">0</span><br>
+            Pending - <span id="pending">0</span>
+        </p>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
